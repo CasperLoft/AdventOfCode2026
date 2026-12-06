@@ -29,4 +29,7 @@ Let n be the number of rows and k the number of distinct IDs. Counting is approx
 
 ## 7. Rabbit Holes to Explore Further
 
-- TODO: List questions and topics to investigate.
+- TODO: Explore frequency tables and how `value_counts()` relates IDs in the index to their counts; compare it with Python's `Counter`.
+  - Read [pandas `value_counts`](https://pandas.pydata.org/docs/reference/api/pandas.Series.value_counts.html) and [Python's `Counter`](https://docs.python.org/3/library/collections.html#collections.Counter).
+- TODO: Investigate ranking and tie handling when several IDs have the same frequency, especially at the top-three or bottom-three boundary.
+  - Start with the sorting behavior in [pandas `value_counts`](https://pandas.pydata.org/docs/reference/api/pandas.Series.value_counts.html).

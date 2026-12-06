@@ -29,4 +29,9 @@ For n waypoints, mapping and either distance calculation take O(n) time and O(n)
 
 ## 7. Rabbit Holes to Explore Further
 
-- TODO: List questions and topics to investigate.
+- TODO: Study modular arithmetic and circular movement, including why this puzzle treats zero distance as a full lap.
+  - Read [Khan Academy's introduction to modular arithmetic](https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/a/what-is-modular-arithmetic).
+- TODO: Learn how custom sort keys and tuple ordering express multiple sorting rules.
+  - Read [Python's sorting guide](https://docs.python.org/3/howto/sorting.html).
+- TODO: Practice iterating over adjacent pairs and understand how `pairwise()` is used for successive waypoints.
+  - Read the [`itertools.pairwise` documentation](https://docs.python.org/3/library/itertools.html#itertools.pairwise).
