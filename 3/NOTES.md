@@ -29,4 +29,9 @@ Let g be the number of grid cells and t the number of marked cells. Building the
 
 ## 7. Rabbit Holes to Explore Further
 
-- TODO: List questions and topics to investigate.
+- TODO: Learn the basic mathematics of complex numbers, including real and imaginary parts, the complex plane, and how multiplication represents rotation and scaling.
+  - Read [Complex Numbers — Basic Mathematics](https://learn.groundupmath.org/parts/4-topics/14-complex-numbers) for an introduction, worked examples, and a visualization of multiplication.
+- TODO: Explore how complex numbers are used in software engineering, including geometry, graphics, and signal processing.
+  - Read [A review of the complex plane — CMU Intro to Computer Music](https://www.cs.cmu.edu/~15322/book/ch05/01.html) for the connection between rotation, periodic phenomena, and audio signals.
+- TODO: Practice working with complex numbers in Python, including `complex`, `j` literals, `.real`, `.imag`, and arithmetic.
+  - Read the Python documentation on [numeric types](https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex) and [`cmath`](https://docs.python.org/3/library/cmath.html) for built-in complex numbers and functions such as polar conversion.
